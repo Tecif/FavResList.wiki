@@ -12,5 +12,5 @@ Firebase: expands to become a unified app platform
 Fiddler:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet. Fiddler allows you to inspect all HTTP(S) traffic, set breakpoints, and "fiddle" with incoming or outgoing data. Fiddler includes a powerful event-based scripting subsystem, and can be extended using any .NET language.
 
 
-![Fabric]( https://cdn-images-1.medium.com/max/800/1*m-HNQQ11XW27eXioYYzkaQ.png)
+![Fabric](https://get.fabric.io//assets/dashboard/hero-logo-311d8c03be442d45f355677aae27985c.png)
 Fabric (Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
