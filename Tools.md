@@ -1,20 +1,20 @@
 ## TOOLS
 
 ![android](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Android_robot_2014.svg/100px-Android_robot_2014.svg.png)
-Android: Mobile operation system
+**Android**: Mobile operation system
 
 
 ![Firebase](https://firebase.google.com/_static/5ca761a112/images/firebase/lockup.png)
-Firebase: expands to become a unified app platform 
+**Firebase**: expands to become a unified app platform 
 
 
 ![fiddler](https://chocolatey.org//content/packageimages/fiddler.2.4.9.9.svg)
-Fiddler:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet. Fiddler allows you to inspect all HTTP(S) traffic, set breakpoints, and "fiddle" with incoming or outgoing data. Fiddler includes a powerful event-based scripting subsystem, and can be extended using any .NET language.
+**Fiddler**:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet. Fiddler allows you to inspect all HTTP(S) traffic, set breakpoints, and "fiddle" with incoming or outgoing data. Fiddler includes a powerful event-based scripting subsystem, and can be extended using any .NET language.
 
 
 ![Fabric](https://flock.fabric.io/images/fabric_logo.png)
-Fabric (Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
+**Fabric **(Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
 
 
 ![Genymotion](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj174TxCoP_F37RzCta4xeGXq6_nixmbzSbljAEv1AfCRf3-HtVw)
-Emulator. Speed up your development lifecycle with an easy, accessible, and effective testing and collaboration tool
+**Genymotion**: Emulator. Speed up your development lifecycle with an easy, accessible, and effective testing and collaboration tool
