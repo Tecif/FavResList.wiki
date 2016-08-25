@@ -13,4 +13,5 @@ Fiddler:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your c
 
 
 ![Fabric](https://get.fabric.io//assets/dashboard/hero-logo-311d8c03be442d45f355677aae27985c.png)
+![Fabric](https://flock.fabric.io/images/fabric_logo.png)
 Fabric (Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
