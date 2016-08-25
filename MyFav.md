@@ -1,13 +1,16 @@
 Herramientas:
 
-https://developer.android.com/images/home/nougat_bg.jpg
+![Android](https://developer.android.com/images/home/nougat_bg.jpg)
 Android: Mobile operation system
+
 
 ![Firebase](https://firebase.google.com/_static/5ca761a112/images/firebase/lockup.png)
 Firebase: expands to become a unified app platform 
 
+
 ![fiddler](https://chocolatey.org//content/packageimages/fiddler.2.4.9.9.svg)
 Fiddler:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet. Fiddler allows you to inspect all HTTP(S) traffic, set breakpoints, and "fiddle" with incoming or outgoing data. Fiddler includes a powerful event-based scripting subsystem, and can be extended using any .NET language.
 
-https://cdn-images-1.medium.com/max/800/1*m-HNQQ11XW27eXioYYzkaQ.png
+
+![Fabric]( https://cdn-images-1.medium.com/max/800/1*m-HNQQ11XW27eXioYYzkaQ.png)
 Fabric (Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
