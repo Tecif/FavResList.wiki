@@ -12,8 +12,8 @@
 **Fiddler**:  is a Web Debugging Proxy which logs all HTTP(S) traffic between your computer and the Internet. Fiddler allows you to inspect all HTTP(S) traffic, set breakpoints, and "fiddle" with incoming or outgoing data. Fiddler includes a powerful event-based scripting subsystem, and can be extended using any .NET language.
 
 
-![Fabric](https://flock.fabric.io/images/fabric_logo.png)
-**Fabric **(Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
+![Fabric](https://flock.fabric.io/images/fabric_logo.png) 
+ **Fabric **(Crashlytics): The most powerful, yet lightest weight crash reporting solution.  
 
 
 ![Genymotion](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj174TxCoP_F37RzCta4xeGXq6_nixmbzSbljAEv1AfCRf3-HtVw)
