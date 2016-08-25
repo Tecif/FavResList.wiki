@@ -1,7 +1,6 @@
 ## TOOLS
 
-![Android](//upload.wikimedia.org/wikipedia/commons/thumb/d/db/Android_robot_2014.svg/100px-Android_robot_2014.svg.png)
-
+![android](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Android_robot_2014.svg/100px-Android_robot_2014.svg.png)
 Android: Mobile operation system
 
 
