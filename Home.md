@@ -10,3 +10,5 @@ Actualmente en lo personal se hace uso de Evernote para tener guardado los vinos
 ![](http://tecif.com/romerock/reportes/home1.png)![](http://tecif.com/romerock/reportes/home2.png)![](http://tecif.com/romerock/reportes/home3.png)
 
 Esta app se llevará al BlackBerry world ya que solo es necesario hacer un port para lograr esta parte.
+
+Para ANDROID 4.1 (JELLY_BEAN) 
