@@ -1,5 +1,5 @@
 <div class="footerseccions">
-            <div id="titFooter">**# Siguenos:**</div><br><br>
+            <div id="titFooter">Siguenos:</div><br><br>
             <a target="_blank" href="http://twitter.com/tecif"><img src="http://tecif.com/img/footerTwitter.png"></a>
             <a target="_blank" href="http://www.facebook.com/TECIFSC"><img src="http://tecif.com/img/footerFacebook.png"></a>
             <a target="_blank" href="https://plus.google.com/+TECIFSC/posts"><img src="http://tecif.com/img/footerGoogle.png"></a>
