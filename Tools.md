@@ -1,5 +1,8 @@
 ## TOOLS
 
+Las herramientas y tecnologías usadas para la creación de esta App son las siguientes:
+
+
 ![android](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Android_robot_2014.svg/100px-Android_robot_2014.svg.png)
 **Android**: Mobile operation system
 
@@ -18,3 +21,5 @@
 
 ![Genymotion](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj174TxCoP_F37RzCta4xeGXq6_nixmbzSbljAEv1AfCRf3-HtVw)
 **Genymotion**: Emulator. Speed up your development lifecycle with an easy, accessible, and effective testing and collaboration tool
+
+![](http://www.pngall.com/wp-content/uploads/2016/07/Photoshop-Logo-Free-Download-PNG-180x180.png)  **Photoshop**: La mejor aplicación de edición de imágenes y diseño del mundo constituye la base de casi todos los proyectos creativos. Trabaja en tu escritorio y dispositivos móviles para crear y mejorar fotografías, diseños de aplicaciones web y móviles, arte en 3D, vídeos y mucho más.
