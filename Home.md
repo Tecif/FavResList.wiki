@@ -4,6 +4,10 @@
 
 **PlayLink**: [MyFav](https://play.google.com/store/apps/details?id=com.tecif.myfav)
 
+Esta app se llevará al BlackBerry world ya que solo es necesario hacer un port para lograr esta parte.
+
+**REQUERIMIENTOS**
+Para ANDROID 4.1 (JELLY_BEAN) 
 
 Se opto por esta opción de guardar los restaurantes favoritos. Se escogió el nombre de MyFav (My favorite) ya que posteriormente se pretende usar la app para no solo capturar restaurantes favoritos sino tener un listado por categoría de cosas favoritas como cavas, bebidas preparadas, lugares de comida, etc.
 
@@ -12,6 +16,3 @@ Actualmente en lo personal se hace uso de Evernote para tener guardado los vinos
 
 ![](http://tecif.com/romerock/reportes/home1.png)![](http://tecif.com/romerock/reportes/home2.png)![](http://tecif.com/romerock/reportes/home3.png)
 
-Esta app se llevará al BlackBerry world ya que solo es necesario hacer un port para lograr esta parte.
-
-Para ANDROID 4.1 (JELLY_BEAN) 
