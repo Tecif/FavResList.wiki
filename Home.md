@@ -1,10 +1,10 @@
 
-**MyFav**: You keep a library of the restaurants you visit, and you can order/filter them by price, location, time to eat (breakfast/lunch/dinner, etc.) 
+**MyRes**: You keep a library of the restaurants you visit, and you can order/filter them by price, location, time to eat (breakfast/lunch/dinner, etc.) 
 
 
 ![](http://tecif.com/romerock/qr.png) 
 
-**PlayLink**: [MyFav](https://play.google.com/store/apps/details?id=com.tecif.myfav)
+**PlayLink**: [MyRes](https://play.google.com/store/apps/details?id=com.tecif.myfav)
 
 Esta app se llevará al BlackBerry world ya que solo es necesario hacer un port para lograr esta parte.
 
